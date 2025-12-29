@@ -1,5 +1,7 @@
 from extensions import db
 
+# Customer Entity
+
 class Customer(db.Model):
     __tablename__ = "customer"
 
